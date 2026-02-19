@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}{% endblock title %} | Rachit Collection</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        body { font-family: 'Poppins', sans-serif; background-color: #fcfcfc; }
+        h1, h2, .navbar-brand { font-family: 'Playfair Display', serif; letter-spacing: 1px; }
+        .navbar { background: white !important; border-bottom: 1px solid #eee; }
+        .clothing-card { border: none; border-radius: 15px; transition: all 0.3s ease; background: #fff; }
+        .clothing-card:hover { transform: translateY(-10px); box-shadow: 0 10px 30px rgba(0,0,0,0.08); }
+        .card-img-top { border-radius: 15px 15px 0 0; transition: transform 0.5s ease; }
+        .clothing-card:hover .card-img-top { transform: scale(1.05); }
+        .btn-whatsapp { background-color: #25d366; color: white; border-radius: 25px; font-weight: 600; border: none; }
+        .btn-whatsapp:hover { background-color: #128c7e; color: white; }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg sticky-top py-3">
+        <div class="container">
+            <a class="navbar-brand fs-3" href="/">RACHIT <span class="text-muted">CLO.</span></a>
+            <div class="collapse navbar-collapse">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link px-3" href="/">Shop</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="/about">About</a></li>
+                    <li class="nav-item"><a class="nav-link px-3" href="/contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    {% block body %}{% endblock body %}
+
+    <footer class="bg-white border-top py-5 mt-5">
+        <div class="container text-center text-muted">
+            <p>&copy; 2026 Rachit Collection. Premium Clothing in Gujarat.</p>
+        </div>
+    </footer>
+</body>
+</html>
