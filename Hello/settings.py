@@ -117,10 +117,14 @@ USE_TZ = True
 # https://docs.djangoproject.com/en/6.0/howto/static-files/
 
 STATIC_URL = 'static/'
-#added manually
+
+# Added manually for local static files
 STATICFILES_DIRS = [
     BASE_DIR / "static",
 ]
+
+# ADD THIS LINE HERE:
+STATIC_ROOT = BASE_DIR / "staticfiles"
 import os
 
 MEDIA_URL = '/media/'
@@ -142,4 +146,8 @@ JAZZMIN_SETTINGS = {
         "home.Category": "fas fa-list",
         "home.Contact": "fas fa-envelope", # Icon for customer inquiries
     },
+    "usermenu_links": [
+        {"model": "auth.user"},
+    ],
+    "show_sidebar": True,
 }
