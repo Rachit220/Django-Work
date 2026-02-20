@@ -17,12 +17,17 @@ class Product(models.Model):
     price = models.DecimalField(max_digits=10, decimal_places=2)
     category = models.ForeignKey(Category, on_delete=models.CASCADE, default=1)
     image = models.ImageField(upload_to='clothing_pics/')
-    is_stock = models.BooleanField(default=True)
+    
+    # CHANGE 1: Rename 'is_stock' to 'in_stock' to match admin.py
+    in_stock = models.BooleanField(default=True)
+    
+    # CHANGE 2: Add 'is_featured' to highlight premium items on homepage
+    is_featured = models.BooleanField(default=False)
 
     def __str__(self):
         return self.name
 
-# --- Contact Model (For Inquiries) ---
+# --- Contact Model ---
 class Contact(models.Model):
     name = models.CharField(max_length=122)
     email = models.CharField(max_length=122)

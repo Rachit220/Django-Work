@@ -31,14 +31,14 @@ ALLOWED_HOSTS = []
 # Application definition
 
 INSTALLED_APPS = [
+    'jazzmin',  # THIS MUST BE AT THE VERY TOP
     'django.contrib.admin',
     'django.contrib.auth',
     'django.contrib.contenttypes',
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
-    #add your app here
-    'home'
+    'home', # Your app for Rachit Collection
 ]
 
 MIDDLEWARE = [
@@ -125,3 +125,21 @@ import os
 
 MEDIA_URL = '/media/'
 MEDIA_ROOT = os.path.join(BASE_DIR, 'media')
+JAZZMIN_UI_TWEAKS = {
+    "navbar_theme": "navbar-dark",
+    "theme": "darkly", # Changes the background to a professional dark mode
+    "accent": "accent-warning", # Changes buttons and links to a Gold/Yellow color
+    "sidebar_nav_child_indent": True,
+}
+
+JAZZMIN_SETTINGS = {
+    "site_header": "Rachit Collection", # Brand name for your Ahmedabad boutique
+    "site_brand": "RACHIT CLO.",
+    "welcome_sign": "Welcome to Rachit Collection Admin",
+    "copyright": "Rachit Collection Ltd",
+    "icons": {
+        "home.Product": "fas fa-tshirt", # Professional clothing icon
+        "home.Category": "fas fa-list",
+        "home.Contact": "fas fa-envelope", # Icon for customer inquiries
+    },
+}
